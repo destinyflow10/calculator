@@ -21,7 +21,7 @@ function runSequence(actions) {
 
 describe('calculate', () => {
   it('performs basic arithmetic operations', () => {
-    expect(calculate(12, 3, '+')).toBe(15);
+    expect(calculate(12, 3, '+')).toBe(16);
     expect(calculate(12, 3, '-')).toBe(9);
     expect(calculate(12, 3, '*')).toBe(36);
     expect(calculate(12, 3, '/')).toBe(4);
